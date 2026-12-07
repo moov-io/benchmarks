@@ -64,6 +64,11 @@
     <section class="help">
       <h2>How to read this</h2>
       <ul>
+        <li>
+          The numbers are Go microbenchmarks (<code>ns/op</code>, <code>B/op</code>, <code>allocs/op</code>),
+          not service throughput or HTTP request rates. Each stored point is the median of six samples
+          at <code>GOMAXPROCS=2</code> on a GitHub-hosted <code>ubuntu-24.04</code> runner. Shared runners have noise.
+        </li>
         <li>Each point is one CI run. The x-axis is the run date, not a hash from this hub repo.</li>
         <li>Click a row for the full series. Click a point on the chart to open that project commit on GitHub.</li>
         <li>Click a column header to sort. Click again to reverse. Missing values sink to the bottom.</li>
@@ -88,7 +93,9 @@
         </li>
       </ul>
       <p>
-        Add a library with the workflow in
+        How to read the units, convert <code>ns/op</code> to operations per second, and run the suites locally:
+        <a href="https://github.com/moov-io/benchmarks/blob/master/README.md#reading-the-results">Reading the results</a>
+        in the README. Add a library with the workflow in
         <a href="https://github.com/moov-io/benchmarks/blob/master/docs/adding-a-project.md">adding-a-project.md</a>.
         Questions: <code>oss@moov.io</code>.
       </p>
